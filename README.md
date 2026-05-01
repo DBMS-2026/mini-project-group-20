@@ -1,6 +1,6 @@
-# LexAI - Legal Document Intelligence System
+# CiteAI
 
-LexAI is an intelligent system for processing, analyzing, and retrieving legal documents using state-of-the-art NLP and machine learning techniques.
+CiteAI is a Universal Document Intelligence System for High-Precision Semantic Retrieval that understands context across any specialized field — from Law to Medicine to Engineering.
 
 ## 🚀 Quick Start
 
@@ -17,9 +17,6 @@ pip install -r requirements.txt
 #navigate to PIPELINE
 cd PIPELINE
 
-#build the vectordb, with documents stored in /doc-store
-python build_vectordb.py --reset 
-```
 
 #### Manual Model run/test
 
